@@ -1,0 +1,59 @@
+
+body {
+    font-family: Arial;
+    line-height: 1.6;
+    color: #222;
+    margin: 0;
+}
+
+header {
+    Background-color: lightgray;
+}
+
+header,
+main,
+footer {
+    font-family: Arial;
+    max-width: 900px;
+    padding: 20px;
+}
+
+nav ul {
+    font-family: Arial;
+    list-style: none;
+    padding: 10px;
+    display: inline;
+}
+
+nav a {
+    border: 1px;
+    text-decoration: none;
+}
+
+#navBar {
+    width: 100px;
+    border: solid black 2px;
+    Background-color: White;
+}
+
+#projects {
+    display: inline;
+    padding: 30px;
+    width: 100px;
+    border: solid black 2px;
+    Background-color: lightGray;
+}
+
+#projects a{
+    text-decoration: none;
+    color: black;
+}
+
+#goBack a{
+    width: 100px;
+    padding: 10px;
+    border: solid black 2px;
+    Background-color: lightGray;
+    text-decoration: none;
+    color: black;
+}
