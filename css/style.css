@@ -30,6 +30,18 @@ nav a {
     text-decoration: none;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+
 #navBar {
     width: 100px;
     border: solid black 2px;
