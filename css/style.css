@@ -10,11 +10,16 @@ header {
     Background-color: lightgray;
 }
 
+h1 {
+    text-align: justify;
+    text-align-last: center;
+}
+
 header,
 main,
 footer {
     font-family: Arial;
-    max-width: 900px;
+    max-width: 100%;
     padding: 20px;
 }
 
