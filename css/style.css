@@ -10,6 +10,10 @@ header {
     Background-color: lightgray;
 }
 
+main h2 {
+    text-align: center;
+}
+
 h1 {
     text-align: justify;
     text-align-last: center;
@@ -19,21 +23,30 @@ header,
 main,
 footer {
     font-family: Arial;
-    max-width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
     padding: 20px;
 }
 
 nav ul {
-    font-family: Arial;
     list-style: none;
+    margin: 0;
     padding: 10px;
-    display: inline-flex;
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
+    gap: 20px;
 }
 
 nav a {
-    border: 1px;
+    display: inline-block;
+    width: 100px;
+    padding: 5px;
+    text-align: center;
+    border: solid black 2px;
+    background-color: white;
     text-decoration: none;
+    color: black;
 }
 
 img {
@@ -45,13 +58,6 @@ img {
   width: 100%;
   margin: 0 auto;
   padding: 20px;
-}
-
-
-#navBar {
-    width: 100px;
-    border: solid black 2px;
-    Background-color: White;
 }
 
 .project-list {
