@@ -54,22 +54,15 @@ img {
     Background-color: White;
 }
 
-.project-list {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-}
-
-.project {
+#projects {
+    display: inline;
     padding: 30px;
     width: 100px;
     border: solid black 2px;
-    background-color: lightgray;
-    text-align: center;
+    Background-color: lightGray;
 }
 
-.project a {
+#projects a{
     text-decoration: none;
     color: black;
 }
