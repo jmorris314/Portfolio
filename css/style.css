@@ -75,6 +75,8 @@ img {
 .project {
     width: 350px;
     max-width: 100%;
+    font-size: 25px;
+    font-weight: bold;
     padding: 30px;
     text-align: center;
     border: solid black 2px;
