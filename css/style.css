@@ -85,6 +85,14 @@ img {
     color: black;
 }
 
+.project img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
 #goBack a{
     width: 100px;
     padding: 10px;
